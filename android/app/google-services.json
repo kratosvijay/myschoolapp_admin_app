@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "526699924513",
+    "project_id": "myschool-prodct",
+    "storage_bucket": "myschool-prodct.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526699924513:android:04b9769c257cb8947b2760",
+        "android_client_info": {
+          "package_name": "com.myschool.admin.school_admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIvi7AkEFKA-WOlbowqcBkS-XaXTo7hKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526699924513:android:3b9afa51c49d32867b2760",
+        "android_client_info": {
+          "package_name": "com.myschool.driver.school_driver_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIvi7AkEFKA-WOlbowqcBkS-XaXTo7hKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526699924513:android:b07655849a28ade07b2760",
+        "android_client_info": {
+          "package_name": "com.myschool.parent.school_parent_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIvi7AkEFKA-WOlbowqcBkS-XaXTo7hKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
